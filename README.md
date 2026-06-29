@@ -37,9 +37,7 @@ Developed as part of a college class attended at University of Texas Dallas, thi
 
 1. Clone or download the repository.
 2. Open `index.html` in a modern web browser.
-3. The page loads the confetti library from a CDN:
-   `<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>`
-4. For local development with auto-reload:
+3. For local development with auto-reload:
    - Python: `python3 -m http.server`
    - Node.js: `npx serve .`
 
