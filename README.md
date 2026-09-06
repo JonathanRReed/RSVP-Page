@@ -1,75 +1,31 @@
-# RSVP Page for Noko IRL Event
+# Noko RSVP demo
 
-This is a demo.
+A UT Dallas web-development class project for a sample Noko IRL tasting event. The page has an RSVP form, countdown, sharing controls, and a dark theme.
 
-This is a college class project for a web development course, featuring a dark-mode RSVP page for the Noko IRL tasting event. The page includes an RSVP form, countdown timer, share functionality, and animations.
+Submissions save in the current browser's `localStorage`. They do not reserve a place with an event organizer. The configured event date is October 4, 2025, now in the past.
 
-## Project Overview
+## Preview
 
-Developed as part of a college class attended at University of Texas Dallas, this project demonstrates modern web technologies including responsive design, form validation, localStorage persistence, and accessibility best practices. The page was originally designed with interactive surprise and raffle features, but has been streamlined to focus on core RSVP functionality.
+Open `index.html` in a browser. For a local HTTP server:
 
-## Features
+```bash
+python3 -m http.server
+```
 
-- **RSVP Form**: HTML5 validation, localStorage persistence for submissions, and confetti on successful RSVP.
-- **Countdown Timer**: Displays days, hours, minutes, and seconds until the event date (October 4, 2025).
-- **Share Functionality**: Web Share API with clipboard fallback for sharing.
-- **Dark Mode UI**: Dark theme with gradients and glassmorphism effects.
-- **Accessibility**: Keyboard navigation, screen reader support, and reduced motion preferences.
-- **Responsive Design**: Optimized for desktop and mobile devices.
-- **Animations**: Floating bubbles and background gradients (respects reduced motion settings).
+There is no build step. The confetti library loads from a CDN.
 
-## Technologies Used
+## Files and customization
 
-- **HTML5**: Semantic markup with form validation and accessibility attributes.
-- **CSS3**: Custom properties, container queries, and modern animations.
-- **JavaScript (ES6+)**: IIFE encapsulation, event handling, and DOM manipulation.
-- **Canvas Confetti**: External CDN library for celebratory effects.
-- **LocalStorage API**: Client-side data persistence for RSVP entries.
+| File | Contents |
+| --- | --- |
+| `index.html` | Form, countdown, labels, and validation attributes |
+| `styles.css` | Theme, layout, focus states, and reduced-motion rules |
+| `main.js` | Form storage, countdown, sharing, and confetti |
 
-## Files
+Change `eventDate` in `main.js` for a different demo event. Edit the `:root` variables in `styles.css` for colors. Keep form markup and JavaScript validation aligned when changing fields.
 
-- `index.html` — Main page markup with RSVP form and countdown.
-- `styles.css` — Dark theme styles, animations, and responsive design.
-- `main.js` — Form submission logic, countdown timer, share button, and confetti effects.
-- `.gitignore` — Excludes common development files.
-
-## Quick Start
-
-1. Clone or download the repository.
-2. Open `index.html` in a modern web browser.
-3. For local development with auto-reload:
-   - Python: `python3 -m http.server`
-   - Node.js: `npx serve .`
-
-## Usage
-
-- Fill out the RSVP form with your name, email, and consent.
-- Submit to save your entry locally and trigger confetti.
-- Use the share button to invite others.
-- Watch the countdown timer update in real-time.
-
-## Customization
-
-- Update event date in `main.js` (line 83: `const eventDate = new Date('2025-10-04T00:00:00').getTime();`)
-- Modify theme colors in `styles.css` under the `:root` variables.
-- Adjust form fields or validation in `index.html` and `main.js`.
-
-## Accessibility Features
-
-- Semantic HTML with proper labels and roles.
-- Keyboard navigation for all interactive elements.
-- ARIA live regions for dynamic content announcements.
-- High contrast colors and visible focus indicators.
-- Support for `prefers-reduced-motion` media query.
-
-## Browser Support
-
-- Modern browsers (Chrome, Firefox, Safari, Edge).
-- Progressive enhancement for older browsers.
-- Mobile-friendly responsive design.
+Use sample details when trying the form. Sharing uses the Web Share API with a clipboard fallback. Dynamic status messages use ARIA live regions; animation respects reduced-motion settings.
 
 ## License
 
-This project is part of a college class assignment. The source code is
-available under MIT; event and brand names are excluded. See
-[`LICENSE`](./LICENSE) and [`NOTICE.md`](./NOTICE.md).
+Source code uses [MIT](LICENSE). Event and brand names are excluded. See [NOTICE.md](NOTICE.md).
