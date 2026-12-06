@@ -16,9 +16,6 @@
   };
 
 
-  // ----------------------
-  // Share Page
-  // ----------------------
   sharePageBtn?.addEventListener('click', async () => {
     const shareData = { title: document.title, text: 'Join me at Try Noko IRL ✨', url: location.href };
     try {
@@ -30,9 +27,6 @@
     } catch {}
   });
 
-  // ----------------------
-  // Scroll progress
-  // ----------------------
   function updateScrollProgress() {
     if (!progressBar) return;
     const scrollH = document.documentElement.scrollHeight - document.documentElement.clientHeight;
@@ -69,9 +63,6 @@
     location.hash = '#thanks';
     shootConfetti();
   });
-  // ----------------------
-  // Countdown Timer
-  // ----------------------
   const countdownEl = document.getElementById('countdown');
   const daysEl = document.getElementById('days');
   const hoursEl = document.getElementById('hours');
